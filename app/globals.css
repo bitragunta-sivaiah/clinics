@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #fbf9f5;
+  color: #1b2420;
+}
+
+::selection {
+  background-color: #e0a458;
+  color: #1b2420;
+}
+
+.container-x {
+  @apply mx-auto w-full max-w-content px-5 md:px-8;
+}
+
+.eyebrow {
+  @apply inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.18em] text-primary;
+}
+
+.divider-dot::before {
+  content: "";
+  @apply inline-block h-1.5 w-1.5 rounded-full bg-accent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
